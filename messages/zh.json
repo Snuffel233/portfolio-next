@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "bio": "简介",
+    "news": "动态",
+    "education": "教育经历",
+    "awards": "荣誉奖项",
+    "projects": "项目经历",
+    "publications": "学术成果",
+    "posts": "博客文章",
+    "resources": "资源分享"
+  },
+  "home": {
+    "greeting": "Hi, I'm",
+    "bio": {
+      "title": "简介",
+      "intro": "我是重庆师范大学计算机与信息科学学院{major}专业的学生。",
+      "major": "智能科学与技术",
+      "research": "我的研究方向包括{focus}、机器学习优化算法和非线性动力学。",
+      "focus": "机器学习算法中的隐私保护",
+      "scholarship": "荣获教育部 2024-2025 学年{award}。",
+      "award": "国家奖学金"
+    },
+    "news": {
+      "title": "最新动态"
+    },
+    "education": {
+      "title": "教育经历",
+      "degree": "本科",
+      "gpa": "绩点",
+      "current": "在读"
+    },
+    "awards": {
+      "title": "荣誉奖项"
+    },
+    "projects": {
+      "title": "项目经历",
+      "role": "角色",
+      "period": "时间",
+      "description": "项目描述",
+      "projectInfo": "项目信息",
+      "responsibilities": "主要职责",
+      "achievements": "主要成果",
+      "additionalDetails": "详细信息",
+      "viewAll": "查看全部",
+      "viewDetails": "查看详情"
+    },
+    "publications": {
+      "title": "学术成果"
+    },
+    "posts": {
+      "title": "最新文章",
+      "readMore": "阅读更多"
+    },
+    "resources": {
+      "title": "资源分享",
+      "download": "下载"
+    }
+  },
+  "contact": {
+    "email": "AlkaidMegrez@outlook.com",
+    "university": "重庆师范大学",
+    "location": "中国重庆",
+    "personality": "ENFP"
+  },
+  "buttons": {
+    "github": "GitHub",
+    "orcid": "ORCID",
+    "resume": "简历"
+  },
+  "footer": {
+    "rights": "版权所有",
+    "openSourceNotice": "此模板将在近期开源，欢迎关注我的",
+    "openSourceGithub": "GitHub"
+  },
+  "projects": {
+    "title": "项目经历",
+    "description": "我的项目和工作经验合集",
+    "backToHome": "返回首页"
+  }
+}

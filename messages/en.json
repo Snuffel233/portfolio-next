@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "bio": "Bio",
+    "news": "News",
+    "education": "Education",
+    "awards": "Awards",
+    "projects": "Projects",
+    "publications": "Publications",
+    "posts": "Posts",
+    "resources": "Resources"
+  },
+  "home": {
+    "greeting": "Hi, I'm",
+    "bio": {
+      "title": "Bio",
+      "intro": "I'm a student majoring in {major} at the School of Computer and Information Science, Chongqing Normal University.",
+      "major": "Intelligence Science and Technology",
+      "research": "My research focuses on {focus}, machine learning optimization algorithms, and nonlinear dynamics.",
+      "focus": "privacy protection in machine learning algorithms",
+      "scholarship": "{award} recipient by the Ministry of Education for the 2024-2025 academic year.",
+      "award": "National Scholarship"
+    },
+    "news": {
+      "title": "News"
+    },
+    "education": {
+      "title": "Education",
+      "degree": "Bachelor's Degree",
+      "gpa": "GPA",
+      "current": "Current"
+    },
+    "awards": {
+      "title": "Awards & Honors"
+    },
+    "projects": {
+      "title": "Projects",
+      "role": "Role",
+      "period": "Period",
+      "description": "Description",
+      "projectInfo": "Project Info",
+      "responsibilities": "Key Responsibilities",
+      "achievements": "Key Achievements",
+      "additionalDetails": "Additional Details",
+      "viewAll": "View All",
+      "viewDetails": "View Details"
+    },
+    "publications": {
+      "title": "Publications"
+    },
+    "posts": {
+      "title": "Latest Posts",
+      "readMore": "Read more"
+    },
+    "resources": {
+      "title": "Resources",
+      "download": "Download"
+    }
+  },
+  "contact": {
+    "email": "AlkaidMegrez@outlook.com",
+    "university": "Chongqing Normal University",
+    "location": "Chongqing, China",
+    "personality": "ENFP"
+  },
+  "buttons": {
+    "github": "GitHub",
+    "orcid": "ORCID",
+    "resume": "Resume"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "openSourceNotice": "This template will be open-sourced soon. Follow my",
+    "openSourceGithub": "GitHub"
+  },
+  "projects": {
+    "title": "Projects",
+    "description": "A collection of my projects and work experience",
+    "backToHome": "Back to Home"
+  }
+}
